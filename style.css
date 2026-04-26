@@ -1,0 +1,42 @@
+body{
+    background-color: peachpuff;
+    font-family: sans-serif;
+}
+h1{
+    color: grey;
+    font-family: 'Times New Roman', Times, serif;
+}
+h1{
+  border-bottom: 30px ;
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+}
+nav ul{
+    background-color: sandybrown;
+    border-color: seashell;
+    padding: 18px;
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 2px;
+}
+a{
+    color: slateblue;
+}
+nav ul li a{
+text-decoration: none;
+color: olive;
+}
+img{
+    border-radius: 30px;
+}
+div{
+    position: relative;
+    padding-bottom: 40%;
+}
+tr, th, td{
+    border: px solid honeydew;
+}
+h2{
+    margin-bottom: 50px;
+}
